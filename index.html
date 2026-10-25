@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f6eee3">
+  <meta name="description" content="A little place made with care, honesty, and a promise.">
+
+  <title>A Promise — For Rain</title>
+
+  <!-- Elegant typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <div class="site-shell">
+
+    <!-- =========================
+         FIXED SITE HEADER
+    ========================== -->
+    <header class="site-header">
+      <a class="brand" id="brandLink" href="#welcome" aria-label="Return to the welcome page">
+        <span class="brand-symbol">R</span>
+        <span class="brand-copy">
+          <span class="brand-title">A Letter, A Promise</span>
+          <span class="brand-subtitle">written with sincerity</span>
+        </span>
+      </a>
+
+      <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+        <span class="music-icon" id="musicIcon" aria-hidden="true">♫</span>
+        <span class="music-label" id="musicLabel">Play music</span>
+      </button>
+    </header>
+
+    <!-- =========================
+         MAIN SCREEN AREA
+    ========================== -->
+    <main class="main-content">
+
+      <!-- WELCOME SCREEN -->
+      <section class="screen welcome-screen active" id="welcome" aria-labelledby="welcomeTitle">
+        <div class="welcome-content">
+
+          <div class="ornament ornament-top" aria-hidden="true">
+            <span></span>
+            <i>✧</i>
+            <span></span>
+          </div>
+
+          <p class="eyebrow">A small request, before we begin</p>
+
+          <h1 class="welcome-title" id="welcomeTitle">
+            Before you open<br>
+            <span>this little surprise</span>
+          </h1>
+
+          <div class="title-flourish" aria-hidden="true">
+            <span class="flourish-line"></span>
+            <span class="flourish-diamond">◇</span>
+            <span class="flourish-line"></span>
+          </div>
+
+          <p class="welcome-message">
+            There's something I'd like you to prepare first.
+            Nothing expensive, nothing difficult—just a tiny
+            thing that will make this moment a little more special.
+          </p>
+
+          <div class="request-card">
+            <div class="request-icon" aria-hidden="true">
+              <svg viewBox="0 0 100 100" role="img">
+                <path d="M25 20 L75 20 L75 70 L25 70 Z"
+                      fill="#f8eee0" stroke="#b38b56" stroke-width="1.5"/>
+                <path d="M20 25 L70 25 L70 75 L20 75 Z"
+                      fill="#fffaf2" stroke="#9c7045" stroke-width="1.5"/>
+                <path d="M20 25 L45 50 L70 25"
+                      fill="none" stroke="#c6a16c" stroke-width="1.3"/>
+                <path d="M20 75 L38 55 M70 75 L52 55"
+                      fill="none" stroke="#c6a16c" stroke-width="1.3"/>
+                <path d="M45 50 L48 46 L51 50 L48 54 Z"
+                      fill="#b77a72"/>
+              </svg>
+            </div>
+
+            <p class="request-label">Your little preparation</p>
+            <p class="request-title">One square piece of paper</p>
+            <p class="request-description">
+              Any color you like. Any kind you have nearby.
+              Just one small square.
+            </p>
+          </div>
+
+          <p class="quiet-note">
+            Take your time. I'll be right here.
+          </p>
+
+          <button class="primary-button" id="openButton" type="button">
+            <span>I'm ready</span>
+            <span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <div class="ornament ornament-bottom" aria-hidden="true">
+            <span></span>
+            <i>❦</i>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- TUTORIAL SCREEN -->
+      <section class="screen tutorial-screen" id="tutorial" aria-labelledby="tutorialTitle" hidden>
+        <div class="tutorial-content">
+
+          <div class="section-heading">
+            <p class="eyebrow">A little something to make together</p>
+            <h2 id="tutorialTitle">
+              Let's make it <span>by hand.</span>
+            </h2>
+            <p class="section-description">
+              Follow along at your own pace. There's no need to rush.
+            </p>
+          </div>
+
+          <div class="tutorial-frame">
+            <div class="frame-corner corner-tl" aria-hidden="true"></div>
+            <div class="frame-corner corner-tr" aria-hidden="true"></div>
+            <div class="frame-corner corner-bl" aria-hidden="true"></div>
+            <div class="frame-corner corner-br" aria-hidden="true"></div>
+
+            <div class="video-wrap">
+              <video
+                id="tutorialVideo"
+                controls
+                playsinline
+                preload="metadata"
+                aria-label="Paper folding tutorial">
+                <source src="tutorial.mp4" type="video/mp4">
+                Your browser does not support HTML video.
+              </video>
+            </div>
+          </div>
+
+          <div class="tutorial-caption">
+            <span class="caption-flower" aria-hidden="true">✿</span>
+            <p>
+              A little patience, a little care, and something made
+              by your own hands.
+            </p>
+            <span class="caption-flower" aria-hidden="true">✿</span>
+          </div>
+
+          <div class="tutorial-reminder">
+            <span class="reminder-mark" aria-hidden="true">✦</span>
+            <span>Pause the video whenever you need more time.</span>
+          </div>
+
+          <div class="tutorial-actions">
+            <button class="secondary-button" id="backToWelcome" type="button">
+              <span aria-hidden="true">←</span>
+              <span>Go back</span>
+            </button>
+
+            <button class="primary-button" id="toLetterButton" type="button">
+              <span>Continue to your letter</span>
+              <span class="button-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <p class="tutorial-footnote">Made with care, especially for you.</p>
+        </div>
+      </section>
+
+      <!-- LETTER SCREEN: THE ONLY SCROLLABLE SCREEN -->
+      <section class="screen letter-screen" id="letter" aria-labelledby="letterTitle" hidden>
+        <div class="letter-page">
+
+          <div class="letter-top-ornament" aria-hidden="true">
+            <span class="ornament-rule"></span>
+            <span class="ornament-center">❦</span>
+            <span class="ornament-rule"></span>
+          </div>
+
+          <div class="letter-kicker">A Brand New Start</div>
+
+          <h2 class="letter-heading" id="letterTitle">
+            For you, <span>Rain.</span>
+          </h2>
+
+          <div class="letter-date">
+            <span class="date-line"></span>
+            <span>Written from the heart</span>
+            <span class="date-line"></span>
+          </div>
+
+          <div class="letter-body">
+            <p class="salutation">Dear Rain,</p>
+
+            <p>
+              I made this because I wanted to do something that could show
+              you how genuinely sorry I am for all the pain I've caused you.
+              I know the words alone can't undo everything I've done, and I
+              know that I've already broken so many promises to you that you
+              have very little reason left to believe in another one from me.
+              But even so, I want to make this promise to you, and this time,
+              I genuinely will live up to it.
+            </p>
+
+            <p>
+              I'm sorry Rain, for betraying every single thing I said I
+              wouldn't do to you.I'm sorry for another trauma and pain
+              I've caused you, especially when I became so desperate to
+              keep you that I ended up traumatizing you even more. You
+              never deserved any of that. You never deserved to be put through
+              those things by someone who was supposed to love you and make you
+              feel safe. And that person was me.
+            </p>
+
+            <p>
+             There was never anything wrong with you. You were never the
+             problem, and you were never someone who wasn't enough. I failed
+             as your partner. You are such a wonderful partner, someone anyone
+             would be lucky to have, and I hate knowing that I treated someone
+             as precious as you like that. There's no excuse to the things that
+             I have done. I'm really sorry.
+            </p>
+
+            <p>
+             I truly do love you, Rain. Looking back at everything I've done,
+             it hurts knowing that I caused so much pain to someone I genuinely
+             love, pain that you never deserved to experience. I always have
+             wished to go back and make a different choice. But I know I can't
+             change anything in the past, no matter how much I regret it. I
+             must live with it.
+            </p>
+
+            <p>
+             What I can do is try to make things right from here on. I know I'm
+             not at my best right now either, and I know I might not be able to
+             make up for everything right away. But I don't want that to become
+             an excuse to keep putting things off or to give you another promise
+             that I'll eventually break. I want to give you the best of me that I
+             can, while continuing to work on the parts of myself that need to change.
+            </p>
+
+            <p>
+              I know I've said promises before, and I know that saying I won't
+              repeat my mistakes doesn't automatically make those words believable.
+              That's why I don't want this to end with me simply telling you that
+              I'll change/ I want to do the work, even when it takes time, and even
+              when I have to face the consequences of what I've done. I want to
+              make up for the things I've put you through, not by expecting you to
+              forget them, but by showing you that I'm willing to take responsibility
+              for them and become better.
+            </p>
+
+            <p>
+             I know that trust has to be earned, and if you allow me the chance,
+             I want to earn it through the little things I do every day. not just
+             through big promises or moments like this.
+            </p>
+
+            <p>
+              I honestly hope that, even after everything, you'll give me one
+              last chance to show you that I can keep my word. I know I have
+              given you so many reasons not to believe in me anymore, and I
+              understand why. But I want to give this promise everything I have,
+              and i want my actions to speak for me when my words is not enough.
+            </p>
+
+            <p>
+              If you have made the ring, it might be made of paper, But the promise
+              I want it to represent is something I don't want to treat lightly. I 
+              know this little gesture doesn't make up for everything. It's simply
+              my way of giving you something that represents what I want to commit
+              myself to. Being more honest, more faithful, more understanding, and
+              more deserving of the love I say I have for you. (Even if you didn't
+              made the ring I will still keep the promise.)
+            </p>
+
+            <p>
+              I'm sorry, Rain. For everything I've done, for the pain I've caused,
+              for the times I failed you, and for all the things you deserved from
+              me that I didn't give you. I can't promise that I'll suddenly become
+              perfect, but I can promise that I will keep working on myself, keep
+              trying, and take this seriously. I want to become someone whose love
+              you can see in his actions, someone who doesn't take your heart for
+              granted, and someone who understands that loving you means making
+              choices that protect our relationship, even when no one is watching.
+            </p>
+
+            <p>
+              I love you, Rain. And if you give me this last chance, I won't treat
+              it as something I'm automatically entitled to. I'll treat it as an
+              opportunity to show you, little by little, that I meant every word
+              of this promise.
+            </p>
+
+            <p class="promise-line">
+              I'm sorry Love. And this time, I truly want to prove it.
+            </p>
+
+            <p class="closing">With sincerity,</p>
+            <p class="signature">Someone who wants to do better</p>
+          </div>
+
+          <div class="letter-seal" aria-hidden="true">
+            <span>K</span>
+            <i>✧</i>
+          </div>
+
+          <div class="letter-bottom-ornament" aria-hidden="true">
+            <span class="ornament-rule"></span>
+            <span class="ornament-center">✧</span>
+            <span class="ornament-rule"></span>
+          </div>
+
+          <p class="letter-postscript">
+            <span>Postscript</span>
+            I love you sooo soo soo muchh.
+          </p>
+
+          <div class="letter-actions">
+            <button class="secondary-button" id="replayButton" type="button">
+              <span aria-hidden="true">↺</span>
+              <span>Return to the beginning</span>
+            </button>
+          </div>
+
+          <p class="letter-footer">A little reminder, wrapped in a little care.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <span class="footer-flower" aria-hidden="true">✧</span>
+      <span>Made with care</span>
+      <span class="footer-flower" aria-hidden="true">✧</span>
+    </footer>
+  </div>
+
+  <!-- Background music file should be in this folder -->
+  <audio id="backgroundMusic" src="background-music.mp3" loop preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
